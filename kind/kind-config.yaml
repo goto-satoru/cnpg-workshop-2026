@@ -7,7 +7,9 @@ networking:
   kubeProxyMode: "ipvs"
 nodes:
 - role: control-plane
-  image: kindest/node:v1.34.3
+  # image: kindest/node:v1.34.11
+  # 1.35 allows dynamic load of PG extensions
+  image: kindest/node:v1.35.8
   extraPortMappings:
   # The API server is exposed via networking.apiServerAddress and apiServerPort
   # Postgres is exposed via hostPort 5432 and 5444, and containerPort 30432 and 30444
@@ -25,8 +27,8 @@ nodes:
     protocol: TCP
 
 - role: worker
-  image: kindest/node:v1.34.3
+  image: kindest/node:v1.35.8
 - role: worker
-  image: kindest/node:v1.34.3
+  image: kindest/node:v1.35.8
 - role: worker
-  image: kindest/node:v1.34.3
+  image: kindest/node:v1.35.8

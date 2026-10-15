@@ -24,24 +24,25 @@ metadata:
   namespace: edb
 spec:
   instances: 3
-  imageName: docker.enterprisedb.com/k8s/edb-postgres-advanced:16.11
-  imagePullSecrets:
-  - name: edb-pull-secret
+  # imageName: docker.enterprisedb.com/k8s/edb-postgres-advanced:16.15
+  imageName: my-registry/edb-postgres-advanced-aidb:16.15
+  # imagePullSecrets:
+  # - name: edb-pull-secret
   storage:
     size: 1Gi
 
-  backup:
-    retentionPolicy: "1d" # Keep backups for 1 day
-    barmanObjectStore:
-      destinationPath: "s3://barman"
-      endpointURL: "http://silo.edb.svc.cluster.local:9000"
-      s3Credentials:
-        accessKeyId:
-          name: backup-storage-creds
-          key: ACCESS_KEY_ID
-        secretAccessKey:
-          name: backup-storage-creds
-          key: SECRET_ACCESS_KEY
-      wal:
-        compression: gzip
-        maxParallel: 2
+  # backup:
+  #   retentionPolicy: "1d" # Keep backups for 1 day
+  #   barmanObjectStore:
+  #     destinationPath: "s3://barman"
+  #     endpointURL: "http://silo.edb.svc.cluster.local:9000"
+  #     s3Credentials:
+  #       accessKeyId:
+  #         name: backup-storage-creds
+  #         key: ACCESS_KEY_ID
+  #       secretAccessKey:
+  #         name: backup-storage-creds
+  #         key: SECRET_ACCESS_KEY
+  #     wal:
+  #       compression: gzip
+  #       maxParallel: 2
