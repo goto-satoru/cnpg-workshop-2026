@@ -28,10 +28,7 @@ nodes:
 
 - role: worker
   image: kindest/node:v1.35.8
-  image: kindest/node:v1.35.8
 - role: worker
   image: kindest/node:v1.35.8
-  image: kindest/node:v1.35.8
 - role: worker
-  image: kindest/node:v1.35.8
   image: kindest/node:v1.35.8

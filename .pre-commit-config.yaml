@@ -1,7 +1,7 @@
 ---
 repos:
 - repo: https://github.com/gitguardian/ggshield
-  rev: v1.55.0
+  rev: v1.57.0
   hooks:
   - id: ggshield
     language_version: python3

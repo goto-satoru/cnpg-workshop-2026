@@ -23,6 +23,13 @@ kubectl create secret docker-registry $SECRET_NAME \
   --docker-password=$EDB_SUBSCRIPTION_TOKEN \
   -n $NS_OPERATOR
 
+kubectl create secret docker-registry $SECRET_NAME \
+  --docker-server=$CLOUDSMITH \
+  --docker-username=$CS_USER \
+  --docker-password=$EDB_SUBSCRIPTION_TOKEN \
+  -n $NS_EPAS
+
+
 echo "Verifying secret..."
 kubectl get secret $SECRET_NAME -n $NS_OPERATOR
 

@@ -12,7 +12,7 @@ metadata:
 type: Opaque
 stringData:
   ACCESS_KEY_ID: silo_admin
-  SECRET_ACCESS_KEY: silo_passwd_1615
+  SECRET_ACCESS_KEY: silo_passwd_1616
   AWS_REGION: us-east-1
 ---
 apiVersion: postgresql.cnpg.io/v1

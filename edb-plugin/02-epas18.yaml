@@ -1,0 +1,20 @@
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: epas18
+spec:
+  instances: 3
+
+  plugins:
+  - name: cnpg.enterprisedb.io
+    parameters:
+      epas: "true"
+
+  imageName: ghcr.io/enterprisedb/edb-postgres-advanced-testing:18-minimal-ubi9
+  imagePullSecrets:
+  - name: edb-pull-secrets
+
+  storage:
+    size: 1Gi
+
+# https://github.com/EnterpriseDB/edb-plugin-for-cnpg/blob/main/doc/epas.md

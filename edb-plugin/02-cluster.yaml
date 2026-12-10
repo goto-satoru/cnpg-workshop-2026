@@ -1,0 +1,15 @@
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: example
+  namespace: edb
+spec:
+  instances: 3
+
+  imagePullSecrets:
+  - name: edb-pull-secrets
+
+  plugins:
+  - name: cnpg.enterprisedb.io
+  storage:
+    size: 1Gi

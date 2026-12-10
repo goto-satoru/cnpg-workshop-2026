@@ -48,6 +48,7 @@ sh 000-handson-setup/install.sh
 
 | スクリプト | 説明 |
 |---|---|
+| `97-del-cnpg-operator.sh` | CNPG オペレーターの Deployment（Pod）と Webhook Service の削除 |
 | `98-del-cnpg-c.sh` | CNPG オペレーターと名前空間の削除 |
 | `99-del-kind.sh` | KIND クラスター全体の削除 |
 
